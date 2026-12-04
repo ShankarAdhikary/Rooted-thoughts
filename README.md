@@ -1,48 +1,75 @@
-# TryHackMe Writeups
+# Security Writeups
 
-Writeups and methodology notes from TryHackMe rooms — covering enumeration, exploitation, and privilege escalation techniques across web, network, and Linux/Windows challenges.
+A personal collection of technical writeups covering Capture The Flag (CTF) competitions, TryHackMe rooms, and Hack The Box machines and challenges. Each writeup documents the reconnaissance, enumeration, exploitation, and post-exploitation process, along with the key takeaways from each challenge.
 
-This repository documents my learning process while working through TryHackMe rooms. The focus is on **methodology and technique**, not just answers — each writeup walks through my thought process from initial recon to full exploitation.
+## Purpose
 
----
+This repository serves three goals:
 
+- **Documentation:** Keep a structured record of techniques and tools used across challenges.
+- **Learning:** Reinforce understanding by explaining each step in a clear, reproducible manner.
+- **Reference:** Provide a searchable archive for revisiting methodologies and commands.
 
-Each writeup generally follows this format:
-1. **Recon / Enumeration** — nmap scans, service discovery
-2. **Exploitation** — vulnerability identification and exploitation steps
-3. **Privilege Escalation** — path to root/admin
-4. **Lessons Learned** — key takeaways and tools used
+## Repository Structure
 
----
+```
+.
+├── ctf/                  # Writeups from CTF competitions
+│   └── <event-name>/
+│       └── <challenge-name>.md
+├── tryhackme/            # TryHackMe rooms
+│   └── <room-name>.md
+├── hackthebox/           # Hack The Box machines and challenges
+│   ├── machines/
+│   │   └── <machine-name>.md
+│   └── challenges/
+│       └── <challenge-name>.md
+├── assets/               # Images and supporting files referenced in writeups
+└── README.md
+```
 
-## 🛠️ Tools & Techniques
+## Index
 
-A running list of tools and techniques used across writeups:
+### CTF Competitions
 
-- **Recon:** Nmap, Gobuster, ffuf, Nikto
-- **Web:** Burp Suite, SQLmap, XSS/SQLi/LFI techniques
-- **Exploitation:** Metasploit, custom scripts, manual exploit dev
-- **Privilege Escalation:** LinPEAS, WinPEAS, GTFOBins
-- **Password Cracking:** Hashcat, John the Ripper
+| Event | Challenge | Category | Difficulty | Writeup |
+|-------|-----------|----------|------------|---------|
+| *Example CTF 2026* | *Example Challenge* | Web | Medium | [View](ctf/example-ctf-2026/example-challenge.md) |
 
----
+### TryHackMe
 
-## 📌 Disclaimer
+| Room | Difficulty | Topics | Writeup |
+|------|------------|--------|---------|
+| *Example Room* | Easy | Enumeration, Privilege Escalation | [View](tryhackme/example-room.md) |
 
-All writeups are for **educational purposes only**, based on rooms available on [TryHackMe](https://tryhackme.com). No copyrighted room content, full solutions, or sensitive credentials are reproduced here. If you're stuck on a room, I'd encourage attempting it yourself before reading a full walkthrough.
+### Hack The Box
 
----
+| Name | Type | Difficulty | OS | Writeup |
+|------|------|------------|----|---------|
+| *Example Machine* | Machine | Easy | Linux | [View](hackthebox/machines/example-machine.md) |
 
-## 📫 Contact
+> **Note:** Replace the example rows above as you add real writeups.
 
-Feel free to reach out or connect:
+## Writeup Template
 
-- **GitHub:** [your-github-username](https://github.com/ShankarAdhikary/)
-- **TryHackMe Profile:** [your-thm-profile](https://tryhackme.com/p/Omega0504)
-- **LinkedIn:** [your-linkedin](https://www.linkedin.com/in/adhikaryxshankar/)
-- **Email:** adhikaryshankarofficial@gmail.com
-- **Instagram:** [your-instagram](https://www.instagram.com/shankyyyyyyy._)
+Each writeup follows a consistent structure:
 
----
+1. **Overview:** Platform, difficulty, category, and a brief summary.
+2. **Reconnaissance:** Scanning and information gathering.
+3. **Enumeration:** Service and application analysis.
+4. **Exploitation:** Vulnerability identification and exploitation steps.
+5. **Privilege Escalation:** Post-exploitation and elevation (where applicable).
+6. **Flags:** User and root (or equivalent) flags, with proof where appropriate.
+7. **Lessons Learned:** Key takeaways and related references.
 
-⭐ If you find this repo helpful, consider giving it a star!
+## Disclaimer
+
+The techniques and tools documented in this repository are intended **solely for educational purposes and authorized testing**. Do not use this information against systems you do not own or do not have explicit written permission to test. Writeups for active Hack The Box machines or TryHackMe rooms may be published only after retirement or completion, in accordance with each platform's policies.
+
+## Contributing
+
+This is primarily a personal repository. Suggestions, corrections, and clarifications are welcome through issues or pull requests.
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE). Writeups are provided as-is for educational purposes.
