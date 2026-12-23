@@ -15,8 +15,7 @@ Side Quests are optional challenges from [Advent of Cyber 2026](https://tryhackm
 | Side Quest 7 | [Peak 404](side-quest-07-peak-404.md) | Unicode normalization, MD5 length extension, SQLi in GPX, MST1 protocol, PID race, symlink, and UAF in Key Lock |
 | Side Quest 8 | [The Stream](side-quest-08-the-stream.md) | Prompt injection, federated OIDC, Azure history, Azure DevOps, cross-cloud trust, EBS forensics, and AES-256-CBC |
 | Side Quest 9 | [Dashing Through the CAN-mas](side-quest-09-dashing-through-the-can-mas.md) | PHP deserialization, HMAC cookie, `disable_functions` escape, SQLi in Fleet Registry, and UDS/CAN diagnostics |
-| Side Quest 10 | The Scaling of Mt. Ransummit (not included in this translation) | Signed ViewState, SMB pivots, RBCD, Active Directory trusts, AD CS, KMS, GPO, and Shamir reconstruction |
-
+| Side Quest 10 | [The Scaling of Mt. Ransummit](side-quest-10-the-scaling-of-mt-ransummit.md) | Network enumeration, proxy exploitation, SMB, Active Directory, domain trusts, lateral movement, and privilege escalation |
 The remaining missions will be added as they are released and solved.
 
 [Back to the Advent of Cyber series](../README.md)
