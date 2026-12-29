@@ -1,0 +1,7 @@
+The_Silence_of_Fireflies.zip 1269319 bytes
+SHA-256 48a541897282b91d3daa60737af3d0264c375c074d7c2a1530e4fdf283c00ef3
+Members 3
+Uncompressed bytes 1401252
+Transmission_01.wav 467084
+Transmission_02.wav 467084
+Transmission_03.wav 467084

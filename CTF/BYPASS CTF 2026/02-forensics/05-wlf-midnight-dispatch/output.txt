@@ -1,0 +1,4 @@
+WLF_Midnight_Dispatch.pcap 875632 bytes
+SHA-256 02f1b7762f649413e78705d008303b8a4972cf0850ed0833cc4b176d6f21e45b
+Captured frames 4066
+IPv4 protocol 17 4066

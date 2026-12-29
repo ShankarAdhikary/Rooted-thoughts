@@ -1,0 +1,15 @@
+butterflyy.zip 1323277 bytes
+SHA-256 a599fc972f4411d53637cce5f8e491f03b229a1fe082cd2b1d6254b99f747931
+Members 5
+Uncompressed bytes 1321819
+handout/a.png 268101
+handout/am.png 238292
+handout/boy.png 300766
+handout/good.png 231669
+handout/i.png 282991
+Seam 3.40
+Seam 2.42
+Seam 2.92
+Seam 2.76
+Byte offset 151302
+BYPASS_CTF{YOu_GOt_FlaG}

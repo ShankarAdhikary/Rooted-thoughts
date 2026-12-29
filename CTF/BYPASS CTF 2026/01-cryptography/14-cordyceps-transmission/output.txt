@@ -1,0 +1,2 @@
+Cordyceps_Transmission.dat 92750 bytes
+SHA-256 dafaaae2b004bd3dcc96d51dfd0cd4024f91f1c396da9a01d27e98538664d135

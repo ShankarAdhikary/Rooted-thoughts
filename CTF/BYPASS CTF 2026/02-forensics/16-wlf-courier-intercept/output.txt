@@ -1,0 +1,4 @@
+WLF_Courier_Intercept.pcap 87078 bytes
+SHA-256 2a9fc1713f941371d9f9050387855214c6701bb7664f327b8ff542c8e1cc5d39
+Captured frames 712
+IPv4 protocol 17 712

@@ -1,0 +1,5 @@
+A_Photograph_for_Sarah.bmp 715774 bytes
+SHA-256 bcd0230f5b2dd0e10d4a6db22d30b09076bbd0b763e7f854f99c22efdaef3b53
+Dimensions 312 19
+Bytes beyond declared BMP 697936
+Trailer signature 50484f54340046a6

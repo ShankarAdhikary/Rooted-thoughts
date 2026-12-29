@@ -1,0 +1,4 @@
+The_Brick_Tax.png 2659166 bytes
+SHA-256 8afe539b02f0b92af008a0d9676f5d2b7946d0364477a01d22d2cf73efb6c99c
+PNG (2118, 2118) RGB frames 1
+Logical grid (353, 353)

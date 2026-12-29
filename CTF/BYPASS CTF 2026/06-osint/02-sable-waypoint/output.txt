@@ -1,0 +1,4 @@
+Sable_Waypoint.png 1335404 bytes
+SHA-256 d17d88c6272a1f9e4b23a4f56000b9afc782bc604d3ee38a95d9933f14b427d4
+PNG (1910, 1280) RGB frames 1
+AF discrepancy 137

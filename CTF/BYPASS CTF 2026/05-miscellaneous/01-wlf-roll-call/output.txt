@@ -1,0 +1,4 @@
+WLF_Roll_Call.csv 373089 bytes
+SHA-256 0b0182577baf38b91c92fa116f716cdae2cb635f3a3d35cd42f7e639ed00682c
+Row count 46
+Rows by column count {3: 46}

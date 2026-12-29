@@ -1,0 +1,10 @@
+The_Breath_We_Lost.zip 3183939 bytes
+SHA-256 b8e3127cfb38152e3bf367811c5dc78ea6be3af0e69ebcb332a324146f1ae9aa
+Members 5
+Uncompressed bytes 3196711
+Patient_01.png 800561
+Patient_02.png 794010
+Patient_03.png 802230
+Patient_04.png 799505
+SHA256SUMS.txt 405
+Wrote lexicon.png (1024, 1024, 3)

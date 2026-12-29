@@ -1,0 +1,3 @@
+**/challenge/** -text -diff
+*.md text eol=lf
+*.py text eol=lf

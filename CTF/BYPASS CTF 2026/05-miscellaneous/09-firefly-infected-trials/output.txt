@@ -1,0 +1,7 @@
+Firefly_Infected_Trials.json 310588 bytes
+SHA-256 9e28aead594649b53c15b2068a3a499be12a65c5a0d64f4f00cda2de629e3ffa
+title str 
+register dict 7
+first_experiment dict 4
+sealed_experiments list 33
+sealed_archive dict 2

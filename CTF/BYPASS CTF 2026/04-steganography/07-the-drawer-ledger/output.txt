@@ -1,0 +1,5 @@
+The_Drawer_Ledger.png 1522378 bytes
+SHA-256 37a191b9c18f4c2edede297ff624b951aad3461a08671de3fc78f1e19e49b2bc
+PNG (2304, 2304) P frames 1
+Palette entries 256
+Distinct RGB values 64

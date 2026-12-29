@@ -1,0 +1,4 @@
+Dead_Air_Hymn.wav 6391070 bytes
+SHA-256 f574b3308c54677d47b43dcd2897b19643cc3760489994f5413e9862ead6151d
+Channels 2 sample rate 8000
+RIFF chunks {'fmt ': 1, 'nrly': 1, 'data': 1, 'nIDX': 1, 'nARC': 1}

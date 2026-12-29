@@ -1,0 +1,7 @@
+handout.zip 29709 bytes
+SHA-256 fd283c9cb168c5c0964925eb3ae62b104a351576e076b268e0ea8b975c07436f
+Members 1
+Uncompressed bytes 73556
+handout/capture.vcd 73556
+Transition GCD (ps) 42633015
+Estimated baud 23456

@@ -1,0 +1,4 @@
+Mercys_Last_Resonance.wav 21206522 bytes
+SHA-256 9609ea79082ce8c4e75443c161e1cf96f70bc3f41da116a0116cedd16ce7f621
+Channels 2 sample rate 24000
+RIFF chunks {'fmt ': 1, 'MRCY': 1, 'data': 1}

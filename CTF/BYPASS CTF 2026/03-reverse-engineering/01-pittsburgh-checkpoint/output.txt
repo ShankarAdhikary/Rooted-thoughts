@@ -1,0 +1,3 @@
+Pittsburgh_Checkpoint.cvm 522128 bytes
+SHA-256 40ffb20a3fca94ed3f33dc6b2bebf78f9cf85cc46cd375e7749ba2cb9cb88534
+First 16 bytes 43564d393e2303007b22666f726d6174

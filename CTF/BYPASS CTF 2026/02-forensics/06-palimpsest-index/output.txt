@@ -1,0 +1,4 @@
+Palimpsest_Index.img 2354688 bytes
+SHA-256 f84cf7849233bcb907b483980a41e08a812039dce3aecc0a8101962955ba42be
+First 16 bytes 50414c4d32002b781b8cce0b227706a9
+512-byte units and remaining bytes (4599, 0)

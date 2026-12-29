@@ -1,0 +1,5 @@
+Firefly_Darkroom.bmp 641826 bytes
+SHA-256 8d12f9ce99763ae8c740de29db78fe94400696fda92526ce1fb7ca87179cbf6b
+Dimensions 576 23
+Bytes beyond declared BMP 602028
+Trailer signature 534e545241494c31

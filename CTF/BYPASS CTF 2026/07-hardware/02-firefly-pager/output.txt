@@ -1,0 +1,5 @@
+handout.zip 767 bytes
+SHA-256 d5313b4e0c416060683370692f68f49dbe6da3c0bed0b5ca8e3ad5f85585c93e
+Members 1
+Uncompressed bytes 417
+handout/firefly_pager.bin 417

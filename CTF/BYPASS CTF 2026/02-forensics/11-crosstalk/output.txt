@@ -1,0 +1,6 @@
+capture.pcap 2072 bytes
+SHA-256 91eb7e6213f49b5924d3314d1ff4a9cd2d0d1949cd236c4faa7a6d4f712d5109
+Captured frames 16
+IPv4 protocol 17 16
+dump.bin 512 bytes
+SHA-256 482bd78e4a478a5757a15e79638f993f34a62fc51a5897289f4d6fa137435f0e

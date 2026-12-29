@@ -1,0 +1,5 @@
+send_money_get_flag.jpeg 68589 bytes
+SHA-256 8cba129d228399cf1715b4871c822bc58d369ca59817f593fed711eb4b522867
+JPEG (884, 998) RGB frames 1
+Image MD5 ff696045bf9bc7d68247f922df60e5ba
+BYPASS_CTF{make.me.richh@fam}

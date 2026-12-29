@@ -1,0 +1,7 @@
+The_Colours_We_Lost.png 1296425 bytes
+SHA-256 cc42e8b7330239356e7f82677299c56a7f30374e17459e738596848700d7d3da
+PNG (1920, 1080) RGB frames 1
+Wrote R.png
+Wrote G.png
+Wrote B.png
+Rounded location: 18.607,73.875

@@ -1,0 +1,7 @@
+CAP-ID pairs: 20
+Record 01 verified: 693a93d0
+Record 02 verified: 84437af6
+Record 03 verified: 8238ab5a
+Record 04 verified: d52a77bc
+Record 05 verified: 61c61436
+BYPASS_CTF{th3_c4m3r4_n3v3r_bl1nk3d}

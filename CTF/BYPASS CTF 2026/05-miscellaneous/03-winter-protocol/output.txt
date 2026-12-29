@@ -1,0 +1,3 @@
+File size: 1552463 bytes
+Record count after opening line: 55
+SHA-256: effeacd7bc9415ed191e31515aae0caf5bf5d461a08fe118b09e3175921072cb

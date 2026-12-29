@@ -1,0 +1,5 @@
+Transmission_01.wav 233520 samples
+Transmission_02.wav 233520 samples
+Transmission_03.wav 233520 samples
+Combined duration: 29.19 s
+Spectrum: 2501 columns by 160 rows

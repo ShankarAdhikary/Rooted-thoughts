@@ -1,0 +1,4 @@
+Firefly_Radio_Silence.wav 5055484 bytes
+SHA-256 0feab6cc843c6450d2c518d4e70780826f853e39efc76b25c0169903d0a0502d
+Channels 2 sample rate 16000
+RIFF chunks {'fmt ': 1, 'data': 1, 'bCFG': 1, 'bDAT': 1}

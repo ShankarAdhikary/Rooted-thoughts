@@ -1,0 +1,4 @@
+Nocturne_Relay.wav 8549346 bytes
+SHA-256 a29c59cfcb8937f0318b95632eb37d5d481eea1699aa57fbf18facebb83f3638
+Channels 2 sample rate 8000
+RIFF chunks {'fmt ': 1, 'nrly': 1, 'data': 1, 'nIDX': 1, 'nARC': 1}

@@ -1,0 +1,10 @@
+The_Last_Witness.zip 95905 bytes
+SHA-256 862bdecdc56e14b10a70cf31b5e1c640a6050f00b0113f041ace73d645d79086
+Members 8
+Uncompressed bytes 350921
+board.net 544
+reader.bin 32768
+continuity.csv 190
+code-probe.csv 112
+scope-1.vcd 159154
+scope-2.vcd 157270

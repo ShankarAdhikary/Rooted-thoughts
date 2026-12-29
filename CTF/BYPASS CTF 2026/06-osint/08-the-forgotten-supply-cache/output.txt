@@ -1,0 +1,3 @@
+surveillance_frame_09.png 1091457 bytes
+SHA-256 fe7e14001f1fb2fc96451ce5ce17ec5b25b10ec145d864d922afe5bbe20854f6
+PNG (1920, 543) RGB frames 1

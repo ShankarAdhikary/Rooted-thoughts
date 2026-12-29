@@ -1,0 +1,4 @@
+Joels_Tuning_Fork.wav 397358 bytes
+SHA-256 f0910b4eee1db2974746fe18070e77948f4af899c242d531ac8e38ae9d72eec1
+Channels 1 sample rate 16000
+RIFF chunks {'fmt ': 1, 'data': 1, 'qCFG': 1}

@@ -1,0 +1,26 @@
+FEDRA / QZ 26 / 03:17
+The old watch ends here. Go below floor 127. The roof was floor zero.
+Every floor has 32 posts. Ignore no one, even behind clear glass.
+
+At the start of EACH floor, add every opacity reading on that floor.
+The remainder after full laps of 32 is the sentry's first post.
+West is zero. Walk east on even floors, west on odd ones.
+Wrap at the walls. Visit each post once.
+
+The same four march together. Same weights. Same two lightest marks.
+But the lamps now take turns, one per post.
+RED   GREEN   BLUE   RED   GREEN   BLUE   ...
+Start at RED on the first post below the ledger. Never reset the cycle.
+
+The receiver remembers the last WIRE octet, even across floors.
+It remembered 73 before the first arrival.
+Write down only the rise from the previous wire reading to this one.
+The dial rolls from 255 to zero.
+
+WIRE / first eight / 9b e0 2c 6d c6 e6 1f 3f
+CLEAR / begins RELAY
+CLEAR / CRC32 / 4E82E224
+                                                                                                   
+Stream CRC32: 4E82E224
+WAV CRC32: CCE47224
+Wrote relay.wav and signal.png
