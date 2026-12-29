@@ -36,12 +36,6 @@ This repository collects our 78 scoreboard entries. Each category opens an index
 | 10 | [Sanity](10-sanity/README.md) | 1 | 101 |
 | | **Total** | **78** | **12,951** |
 
-## Selected writeups
-
-- [Butter+Flyyy](05-miscellaneous/07-butter-flyyy/README.md) · Measure the seams between five image strips and extract the hidden text.
-- [dead air](07-hardware/01-dead-air/README.md) · Estimate the serial baud rate directly from waveform transitions.
-- [The Breath we lost](04-steganography/04-the-breath-we-lost/README.md) · Reveal a field lexicon by combining four radiographs.
-- [Echoes of the Old World](06-osint/05-echoes-of-the-old-world/README.md) · Track a storefront across several years of street imagery.
 
 ## Reading the results
 
